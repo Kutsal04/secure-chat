@@ -1,33 +1,23 @@
 # Binaries
 *.exe
-*.exe~
 *.dll
 *.so
 *.dylib
 main
-
-# Test binary
 *.test
-
-# Output
 *.out
 
-# Dependency directories
+# Vendor/Workspace
 vendor/
-
-# Go workspace file
 go.work
 
-# Environment variables
+# Env
 .env
 
-# IDE
+# IDE/Logs/Temp
 .vscode/
 .idea/
-
-# Log files
 *.log
-
-# Temporary files
 *.tmp
 *.temp
+
